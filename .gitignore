@@ -1,0 +1,43 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model files and training artifacts
+*.h5
+*.hdf5
+*.pkl
+*.weights.h5
+
+# KerasTuner directories
+simple_dir/
+my_dir/
+cifar100_tuner/
+
+# Large datasets (optional - kommentera bort om du vill inkludera dem)
+# *.pdf
+
+# Environment variables (om du skapar en .env fil senare)
+.env
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# API keys backup (säkerhetskontroll)
+*api_key*
+*API_KEY*
